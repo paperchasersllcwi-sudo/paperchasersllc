@@ -1,0 +1,695 @@
+1
+00:00:00,050 --> 00:00:04,897
+If you were hurt by a crime, or you lost someone to one, this episode is for you.
+
+2
+00:00:05,183 --> 00:00:09,190
+On this channel, we explain the whole Wisconsin justice system.
+
+3
+00:00:09,489 --> 00:00:13,140
+We cover the accused, the incarcerated, and their families.
+
+4
+00:00:13,440 --> 00:00:17,590
+And we take the people on the other side of the charge just as seriously.
+
+5
+00:00:17,890 --> 00:00:22,695
+Victims are often the people who know the least about what's happening in their own case.
+
+6
+00:00:22,995 --> 00:00:24,799
+Nobody hands them a rulebook.
+
+7
+00:00:25,083 --> 00:00:28,807
+But Wisconsin law does give crime victims written rights.
+
+8
+00:00:29,107 --> 00:00:31,173
+Some are in the state constitution.
+
+9
+00:00:31,473 --> 00:00:32,925
+Some are in the statutes.
+
+10
+00:00:33,225 --> 00:00:37,913
+And one set of rules requires the district attorney to keep you informed.
+
+11
+00:00:52,717 --> 00:01:01,247
+This is The People's Paralegal, brought to you by Paper Chasers LLC, with Michael Winius, Litigation Paralegal and CEO.
+
+12
+00:01:01,550 --> 00:01:05,365
+Before we start: this episode is for education only.
+
+13
+00:01:05,665 --> 00:01:07,402
+It is not legal advice.
+
+14
+00:01:07,702 --> 00:01:10,799
+Paper Chasers LLC is not a law firm.
+
+15
+00:01:11,099 --> 00:01:14,173
+If you are in danger right now, call 9 1 1.
+
+16
+00:01:14,483 --> 00:01:16,190
+Here's the path for Part 1.
+
+17
+00:01:16,490 --> 00:01:18,623
+First, where victims' rights come from.
+
+18
+00:01:18,923 --> 00:01:20,776
+Then, what police have to tell you.
+
+19
+00:01:21,076 --> 00:01:24,413
+Then, the district attorney's duty to keep you informed.
+
+20
+00:01:24,713 --> 00:01:27,506
+And finally, your rights inside the courthouse.
+
+21
+00:01:27,806 --> 00:01:32,680
+In Part 2, we cover the money programs, staying informed after sentencing,
+
+22
+00:01:32,680 --> 00:01:37,148
+safety programs, and what to do when your rights are ignored.
+
+23
+00:01:39,950 --> 00:01:43,311
+Victims' rights in Wisconsin come from two places.
+
+24
+00:01:43,611 --> 00:01:46,351
+The first is the Wisconsin Constitution.
+
+25
+00:01:46,651 --> 00:01:51,914
+Since 1993, Article One, Section Nine-M has required the state to
+
+26
+00:01:51,914 --> 00:01:57,176
+treat crime victims with fairness, dignity, and respect for their privacy.
+
+27
+00:01:57,476 --> 00:02:04,504
+The second is the statutes, mainly Chapter 950, titled Rights of Victims and Witnesses of Crime.
+
+28
+00:02:04,804 --> 00:02:09,054
+Section 950.04 is the basic bill of rights.
+
+29
+00:02:09,354 --> 00:02:15,864
+And Section 971.095 spells out what the district attorney must do.
+
+30
+00:02:16,150 --> 00:02:25,205
+In April 2020, Wisconsin voters approved a major expansion of the constitutional section, commonly called Marsy's Law.
+
+31
+00:02:25,505 --> 00:02:27,501
+It lists sixteen specific rights.
+
+32
+00:02:27,801 --> 00:02:32,266
+It says those rights begin at the moment a person becomes a victim, and
+
+33
+00:02:32,266 --> 00:02:36,731
+that they must be protected just as vigorously as the rights of the accused.
+
+34
+00:02:37,017 --> 00:02:39,645
+The changes took effect in May 2020.
+
+35
+00:02:39,945 --> 00:02:43,471
+A lawsuit argued the ballot question misled voters.
+
+36
+00:02:43,771 --> 00:02:49,661
+In 2023, the Wisconsin Supreme Court rejected that challenge, six to one.
+
+37
+00:02:49,950 --> 00:02:54,289
+The constitution and the statutes define victim a little differently.
+
+38
+00:02:54,589 --> 00:02:58,763
+Under the constitution, a victim is a person against whom an act is
+
+39
+00:02:58,763 --> 00:03:02,616
+committed that would be a crime if a competent adult did it.
+
+40
+00:03:02,916 --> 00:03:05,110
+That covers acts by juveniles, too.
+
+41
+00:03:05,410 --> 00:03:10,933
+Under Chapter 950, a victim is the person against whom the crime was committed.
+
+42
+00:03:11,233 --> 00:03:16,518
+If that person is a child, it includes a parent, guardian, or legal custodian.
+
+43
+00:03:16,818 --> 00:03:22,595
+If the victim can't exercise these rights, a designated person or a family member.
+
+44
+00:03:22,895 --> 00:03:27,161
+If the victim has died, a family member or someone who lived with them.
+
+45
+00:03:27,461 --> 00:03:31,423
+Under either definition, the person accused is never the victim.
+
+46
+00:03:31,717 --> 00:03:33,375
+There's one threshold to know.
+
+47
+00:03:33,675 --> 00:03:41,428
+The statutory rights and services in Chapter 950 apply only if the crime has been reported to law enforcement.
+
+48
+00:03:41,728 --> 00:03:45,807
+Your constitutional status as a victim doesn't depend on that.
+
+49
+00:03:46,107 --> 00:03:51,787
+But almost every notice, service, and program in this series starts with a police report.
+
+50
+00:03:52,083 --> 00:03:54,488
+Here are the sixteen rights in plain English.
+
+51
+00:03:54,788 --> 00:04:02,257
+A crime victim in Wisconsin has the right to be treated with dignity, respect, courtesy, sensitivity, and fairness.
+
+52
+00:04:02,557 --> 00:04:03,967
+The right to privacy.
+
+53
+00:04:04,267 --> 00:04:09,171
+To proceedings free from unreasonable delay, and a timely end to the case.
+
+54
+00:04:09,471 --> 00:04:11,903
+To attend court proceedings, on request.
+
+55
+00:04:12,203 --> 00:04:14,763
+To reasonable protection from the accused.
+
+56
+00:04:15,063 --> 00:04:17,620
+To notice of court proceedings, on request.
+
+57
+00:04:17,919 --> 00:04:20,476
+To confer with the prosecutor, on request.
+
+58
+00:04:20,776 --> 00:04:25,277
+To be heard, on request, in any proceeding where your rights are at stake.
+
+59
+00:04:25,577 --> 00:04:30,877
+That includes release, plea, sentencing, parole, revocation, expungement, and pardon.
+
+60
+00:04:31,178 --> 00:04:36,468
+To have the economic, physical, and psychological effects of the crime considered.
+
+61
+00:04:36,768 --> 00:04:41,270
+To be told about the accused's release, escape, or death, on request.
+
+62
+00:04:41,570 --> 00:04:46,434
+To refuse an interview, deposition, or discovery request from the accused.
+
+63
+00:04:46,734 --> 00:04:49,477
+To full restitution, and help collecting it.
+
+64
+00:04:49,777 --> 00:04:52,570
+To compensation, as provided by law.
+
+65
+00:04:52,870 --> 00:04:57,250
+To information about the investigation and the outcome, on request.
+
+66
+00:04:57,550 --> 00:05:01,517
+And to be told about all of these rights, and how to enforce them.
+
+67
+00:05:01,817 --> 00:05:04,257
+Notice how often those two words came up.
+
+68
+00:05:04,557 --> 00:05:05,561
+On request.
+
+69
+00:05:05,861 --> 00:05:10,038
+Notice of court dates, conferring with the D.A., being heard, and
+
+70
+00:05:10,038 --> 00:05:14,216
+release notices all switch on when the victim asks for them.
+
+71
+00:05:14,516 --> 00:05:18,249
+A victim who never asks may never hear about the case again.
+
+72
+00:05:18,549 --> 00:05:22,300
+That's the most common way victims lose rights they actually had.
+
+73
+00:05:22,617 --> 00:05:25,887
+It also helps to know what Marsy's Law does not do.
+
+74
+00:05:26,187 --> 00:05:29,742
+It does not make the victim a party to the criminal case.
+
+75
+00:05:30,042 --> 00:05:33,888
+It can't override the defendant's federal constitutional rights.
+
+76
+00:05:34,188 --> 00:05:39,350
+It doesn't create a lawsuit for money damages against the state or its officials.
+
+77
+00:05:39,650 --> 00:05:45,874
+And the decision whether to charge, dismiss, or offer a plea deal still belongs to the prosecutor.
+
+78
+00:05:48,683 --> 00:05:50,448
+Your rights start with the police.
+
+79
+00:05:50,750 --> 00:05:56,085
+No later than twenty-four hours after first contact with a victim, the law
+
+80
+00:05:56,085 --> 00:06:01,419
+enforcement agency must make a reasonable attempt to give the victim written information.
+
+81
+00:06:01,719 --> 00:06:05,753
+That information has to include a list of your rights as a victim.
+
+82
+00:06:06,053 --> 00:06:10,137
+Information about the state's Crime Victim Compensation program.
+
+83
+00:06:10,437 --> 00:06:16,802
+How to contact the prosecutor's office, so you can ask for court-date notices and ask to confer.
+
+84
+00:06:17,102 --> 00:06:20,431
+How to get arrest and release information from the jail.
+
+85
+00:06:20,731 --> 00:06:23,415
+What to do if you're threatened or intimidated.
+
+86
+00:06:23,715 --> 00:06:28,711
+And contact information for victim assistance, including medical services.
+
+87
+00:06:29,017 --> 00:06:31,971
+Keep every piece of paper the officer hands you.
+
+88
+00:06:32,271 --> 00:06:35,600
+It shows you where to go for everything else in this episode.
+
+89
+00:06:35,917 --> 00:06:43,426
+Police also have to return your stolen or personal property promptly once it's no longer needed as evidence.
+
+90
+00:06:43,726 --> 00:06:46,327
+Where feasible, that means within ten days.
+
+91
+00:06:46,627 --> 00:06:54,619
+The exceptions are weapons, cash, contraband, property still being tested, and property whose ownership is disputed.
+
+92
+00:06:57,417 --> 00:07:00,273
+This is the part most victims never hear about.
+
+93
+00:07:00,573 --> 00:07:04,842
+Wisconsin law puts specific, written duties on the prosecutor.
+
+94
+00:07:05,150 --> 00:07:08,354
+Duty one is written information within ten days.
+
+95
+00:07:08,654 --> 00:07:15,942
+After the defendant's first court appearance, the D.A. must make a reasonable attempt to give you written information.
+
+96
+00:07:16,243 --> 00:07:23,889
+The deadline is ten days after that appearance, or twenty-four hours before a preliminary hearing, whichever comes first.
+
+97
+00:07:24,189 --> 00:07:27,540
+It has to explain how a criminal case is prosecuted.
+
+98
+00:07:27,840 --> 00:07:29,721
+Your rights, and how to use them.
+
+99
+00:07:30,021 --> 00:07:32,825
+Who to tell if you move and still want notices.
+
+100
+00:07:33,125 --> 00:07:35,637
+The Crime Victim Compensation program.
+
+101
+00:07:35,937 --> 00:07:38,654
+And who to contact with questions about the case.
+
+102
+00:07:38,950 --> 00:07:47,569
+That packet usually comes from your county's Victim Witness Program, which works inside or alongside the D.A.'s office.
+
+103
+00:07:47,869 --> 00:07:51,033
+It often includes a victim rights request form.
+
+104
+00:07:51,333 --> 00:07:52,912
+Fill it out and send it back.
+
+105
+00:07:53,212 --> 00:07:57,088
+Returning that form is how you ask for the on-request rights.
+
+106
+00:07:57,383 --> 00:08:00,034
+Duty two applies once someone is charged.
+
+107
+00:08:00,334 --> 00:08:06,123
+If you asked, the D.A. must offer you a chance to confer about
+
+108
+00:08:06,123 --> 00:08:11,912
+the prosecution, possible outcomes, plea agreements, and sentencing recommendations, as soon as practicable.
+
+109
+00:08:12,212 --> 00:08:16,478
+If you asked, the D.A. must make a reasonable attempt to tell
+
+110
+00:08:16,478 --> 00:08:20,743
+you the date, time, and place of court proceedings, and any changes.
+
+111
+00:08:21,043 --> 00:08:24,926
+That doesn't cover the bail hearing held before the first appearance.
+
+112
+00:08:25,226 --> 00:08:29,200
+If someone is arrested and the D.A. decides not to charge
+
+113
+00:08:29,200 --> 00:08:33,174
+them, the D.A. must make a reasonable attempt to tell you.
+
+114
+00:08:33,474 --> 00:08:35,629
+If charges are dismissed, the same.
+
+115
+00:08:35,929 --> 00:08:41,856
+And if you ask how the case ended, the D.A. must make a reasonable attempt to tell you.
+
+116
+00:08:42,150 --> 00:08:44,102
+Duty three: the judge checks.
+
+117
+00:08:44,402 --> 00:08:47,630
+The law doesn't rely on the D.A.'s word alone.
+
+118
+00:08:47,930 --> 00:08:53,353
+Before a judge accepts a plea, dismisses a charge, or pronounces a sentence, the
+
+119
+00:08:53,353 --> 00:08:58,776
+judge must ask the D.A. whether the victim was offered a chance to confer.
+
+120
+00:08:59,076 --> 00:09:06,468
+At sentencing, the judge also asks whether victims who asked for notice of the sentencing hearing actually got it.
+
+121
+00:09:06,783 --> 00:09:08,794
+Duty four is about sentencing.
+
+122
+00:09:09,094 --> 00:09:13,505
+After a conviction, the D.A. must make a reasonable attempt to tell victims
+
+123
+00:09:13,505 --> 00:09:17,916
+they have the right to make a statement to the court at sentencing.
+
+124
+00:09:18,216 --> 00:09:22,558
+That includes victims of crimes that are read in as part of a plea deal.
+
+125
+00:09:22,858 --> 00:09:30,402
+The Wisconsin Court of Appeals has confirmed that every crime victim has the right to make a statement at disposition.
+
+126
+00:09:30,702 --> 00:09:38,572
+Before sentencing, the D.A. must also try to find out the amount of your losses, so restitution can be requested.
+
+127
+00:09:38,872 --> 00:09:44,473
+And the person who writes the presentence report must make a reasonable attempt to contact you.
+
+128
+00:09:44,783 --> 00:09:46,312
+Two phrases matter here.
+
+129
+00:09:46,612 --> 00:09:48,745
+The first is reasonable attempt.
+
+130
+00:09:49,045 --> 00:09:53,157
+Most of these duties don't guarantee that every call will reach you.
+
+131
+00:09:53,457 --> 00:09:57,896
+If the D.A. calls the number on file and mails a letter
+
+132
+00:09:57,896 --> 00:10:01,965
+to the last address you gave, that's usually a reasonable attempt.
+
+133
+00:10:02,265 --> 00:10:08,976
+That's why you need to tell the Victim Witness office every time your phone, email, or address changes.
+
+134
+00:10:09,276 --> 00:10:10,747
+The second is confer.
+
+135
+00:10:11,047 --> 00:10:12,944
+The D.A. must confer with you.
+
+136
+00:10:13,244 --> 00:10:16,154
+But the D.A. does not have to do what you ask.
+
+137
+00:10:16,454 --> 00:10:21,466
+The prosecutor represents the State of Wisconsin, not the victim personally.
+
+138
+00:10:21,766 --> 00:10:27,924
+Decisions about charges, plea offers, and sentencing recommendations stay with the prosecutor.
+
+139
+00:10:28,224 --> 00:10:32,034
+You still have the right to be heard before those decisions are made.
+
+140
+00:10:34,850 --> 00:10:44,432
+Inside the courthouse, Section 950.04 also gives you the right to attend court, subject to rules that keep witnesses separate.
+
+141
+00:10:44,732 --> 00:10:49,724
+To have your interests considered when the judge decides whether to delay the case.
+
+142
+00:10:50,024 --> 00:10:55,100
+To a waiting area separate from the defendant and the defendant's family, where practical.
+
+143
+00:10:55,400 --> 00:10:57,177
+To have an advocate with you.
+
+144
+00:10:57,477 --> 00:11:04,816
+To have the Victim Witness program contact your employer, to help limit lost pay and benefits from court appearances.
+
+145
+00:11:05,116 --> 00:11:08,099
+To refuse a defense interview or deposition.
+
+146
+00:11:08,399 --> 00:11:17,215
+And for victims reporting certain sexual assaults, to be free from requests by police or prosecutors to take a lie-detector test.
+
+147
+00:11:17,517 --> 00:11:20,693
+There's one more protection, and it's about your job.
+
+148
+00:11:20,993 --> 00:11:25,897
+In Wisconsin, an employer may not fire an employee because the employee
+
+149
+00:11:25,897 --> 00:11:30,801
+was subpoenaed to testify in a criminal case or a juvenile case.
+
+150
+00:11:31,101 --> 00:11:35,038
+You have to tell your employer about the subpoena by the first business
+
+151
+00:11:35,038 --> 00:11:38,974
+day after you receive it, if it will cause you to miss work.
+
+152
+00:11:39,274 --> 00:11:44,940
+An employer who breaks this law can be fined, and ordered to give the job back with back pay.
+
+153
+00:11:45,250 --> 00:11:46,241
+Know the limit.
+
+154
+00:11:46,541 --> 00:11:48,903
+That protection is tied to a subpoena.
+
+155
+00:11:49,203 --> 00:11:54,610
+By its own words, it doesn't cover a victim who goes to court voluntarily without one.
+
+156
+00:11:57,417 --> 00:11:59,317
+Here's Part 1 in four steps.
+
+157
+00:11:59,617 --> 00:12:00,210
+One.
+
+158
+00:12:00,510 --> 00:12:03,350
+Report the crime, and keep the police paperwork.
+
+159
+00:12:03,650 --> 00:12:04,257
+Two.
+
+160
+00:12:04,557 --> 00:12:07,509
+Return the D.A.'s rights request form.
+
+161
+00:12:07,809 --> 00:12:10,157
+That's what activates most of your rights.
+
+162
+00:12:10,457 --> 00:12:11,124
+Three.
+
+163
+00:12:11,424 --> 00:12:15,776
+Keep your contact information current with the Victim Witness office.
+
+164
+00:12:16,076 --> 00:12:16,751
+Four.
+
+165
+00:12:17,051 --> 00:12:23,448
+Ask to confer with the D.A. before any plea deal, and decide whether you want to speak at sentencing.
+
+166
+00:12:23,750 --> 00:12:25,740
+In Part 2, we cover the money.
+
+167
+00:12:26,040 --> 00:12:33,997
+The Crime Victim Compensation program, restitution, and the fund that pays for sexual assault forensic exams.
+
+168
+00:12:34,297 --> 00:12:38,483
+Then how to stay informed after sentencing, safety programs, where to
+
+169
+00:12:38,483 --> 00:12:42,669
+find support, and what to do when your rights are ignored.
+
+170
+00:12:42,969 --> 00:12:50,292
+The full written guide, with every citation, is in the Research Library on the Paper Chasers LLC website.
+
+171
+00:12:50,583 --> 00:12:52,018
+Educational only.
+
+172
+00:12:52,318 --> 00:12:53,765
+Not legal advice.
+
+173
+00:12:54,050 --> 00:13:02,987
+This has been The People's Paralegal, brought to you by Paper Chasers LLC, with Michael Winius, Litigation Paralegal and CEO.
+
+174
+00:13:03,287 --> 00:13:04,499
+Thanks for watching.
