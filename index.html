@@ -263,7 +263,8 @@ p { margin: 0; }
 .cities a:hover { border-color: var(--harbor); color: var(--harbor); }
 
 /* Resources */
-.resources { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.resources { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+@media (max-width: 1100px) { .resources { grid-template-columns: repeat(2, 1fr); } }
 .resource { border-top: 2px solid var(--ink); padding-top: 20px; }
 .resource p { margin-top: 10px; color: var(--ink-2); }
 .resource a.more { display: inline-block; margin-top: 14px; font-weight: 600; }
@@ -766,6 +767,7 @@ p { margin: 0; }
         </p>
         <div class="gate-actions">
           <a class="btn btn-primary" href="after-the-gate.html#sponsor">Sponsor a copy</a>
+          <a class="btn btn-ghost" href="correctional-staff.html">For correctional staff</a>
           <a class="btn btn-ghost" href="https://www.amazon.com/After-Gate-Wisconsin-Reentry-Staying/dp/B0HJ17THHB">Buy on Amazon</a>
           <a class="btn btn-ghost" href="https://open.spotify.com/album/2iSYhLPMBT0nTsjFn93Wup">Listen on Spotify</a>
           <a class="btn btn-ghost" href="https://music.apple.com/us/album/after-the-gate/6815020123">Apple Music</a>
@@ -843,6 +845,11 @@ p { margin: 0; }
           <h3>Client forms</h3>
           <p>The rate sheet, service request checklist, and pardon intake questionnaire, free to download.</p>
           <a class="more" href="articles.html#forms">Get the forms</a>
+        </article>
+        <article class="resource">
+          <h3>For correctional &amp; reentry staff</h3>
+          <p>Work in a prison, jail, or reentry program? Our reentry articles, videos, and printable guides, sorted by topic and free to print and share.</p>
+          <a class="more" href="correctional-staff.html">See the staff resources</a>
         </article>
       </div>
     </div>
