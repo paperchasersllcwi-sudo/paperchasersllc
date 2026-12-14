@@ -101,6 +101,18 @@ li { margin: .35em 0; }
 .menu-panel a { padding: 12px; color: var(--ink); text-decoration: none; border-radius: 6px; font-weight: 500; }
 .menu-panel a:hover { background: var(--mist); }
 
+/* Resources dropdown in the main header nav */
+.nav-drop { position: relative; display: flex; align-items: center; }
+.nav-drop-btn { font: inherit; font-weight: 500; font-size: .96rem; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; white-space: nowrap; }
+.nav-drop-btn::after { content: ""; display: inline-block; margin-left: 6px; vertical-align: middle; border: 4px solid transparent; border-top-color: currentColor; border-bottom: 0; }
+.nav-drop-btn:hover, .nav-drop-btn.is-current { color: var(--harbor); }
+.nav-drop-btn.is-current { text-decoration: underline; text-underline-offset: 6px; }
+.nav-drop-panel { display: none; position: absolute; top: 100%; left: -16px; padding-top: 14px; z-index: 60; }
+.nav-drop:hover .nav-drop-panel, .nav-drop:focus-within .nav-drop-panel, .nav-drop-btn[aria-expanded="true"] + .nav-drop-panel { display: block; }
+.nav-drop-box { min-width: 270px; background: var(--white, #fff); border: 1px solid var(--rule); border-radius: 8px; box-shadow: 0 18px 40px rgba(20,32,46,.16); padding: 8px; display: grid; }
+.site-nav .nav-drop-box a, .nav .nav-drop-box a { padding: 10px 12px; border-radius: 6px; color: var(--ink); text-decoration: none; font-weight: 500; }
+.site-nav .nav-drop-box a:hover, .nav .nav-drop-box a:hover, .nav-drop-box a[aria-current="page"] { background: var(--mist); color: var(--harbor); text-decoration: none; }
+
 /* Page title band (replaces the old logo hero) */
 .page-hero { background: var(--ink); color: #d3dae2; padding: 64px 0 60px; }
 .page-hero .container > *:last-child { margin-bottom: 0; }

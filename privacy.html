@@ -30,8 +30,17 @@
       <a href="attorney-law-firm-services.html">For attorneys</a>
       <a href="fees.html">Fees</a>
       <a href="service-area.html">Service area</a>
-      <a href="articles.html">Library</a>
-      <a href="peoples-paralegal.html">Videos</a>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-resources" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded') !== 'true')">Resources</button>
+        <div class="nav-drop-panel" id="nav-resources">
+          <div class="nav-drop-box">
+            <a href="articles.html">Research library</a>
+            <a href="peoples-paralegal.html">The People&rsquo;s Paralegal (videos)</a>
+            <a href="correctional-staff.html">For correctional staff</a>
+            <a href="after-the-gate.html">After the Gate</a>
+          </div>
+        </div>
+      </div>
       <a href="about.html">About</a>
     </nav>
 
