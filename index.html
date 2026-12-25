@@ -398,6 +398,16 @@ p { margin: 0; }
   .book { max-width: 260px; }
   .tracks { grid-template-columns: 1fr; }
 }
+  
+/* Two-row desktop header: the menu has its own line, so it can't run into the name */
+.brand { flex-shrink: 0; }
+@media (min-width: 1061px) {
+  html { scroll-padding-top: 140px; }
+  .header-row { flex-wrap: wrap; row-gap: 0; padding-top: 6px; }
+  .header-actions { margin-left: auto; }
+  .header-phone { display: inline; }
+  .nav { order: 3; flex-basis: 100%; justify-content: center; gap: 34px; margin: 6px 0 0; padding: 11px 0; border-top: 1px solid var(--rule); }
+}
   </style>
 
 
