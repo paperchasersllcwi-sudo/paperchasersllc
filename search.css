@@ -1,0 +1,28 @@
+.search-toggle { display: inline-flex; align-items: center; gap: 6px; min-height: 42px; padding: 0 12px; background: none; border: 1px solid var(--rule); border-radius: 6px; color: var(--ink); font: 600 .95rem/1 var(--sans); cursor: pointer; }
+.search-toggle:hover, .search-toggle[aria-expanded="true"] { color: var(--harbor); border-color: var(--harbor); }
+.search-panel { position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--rule); box-shadow: 0 18px 40px rgba(20,32,46,.16); padding: 16px 0; max-height: 75vh; overflow-y: auto; }
+.search-panel[hidden] { display: none; }
+.search-input { width: 100%; min-height: 48px; padding: 0 14px; font: 1rem var(--sans); color: var(--ink); border: 2px solid var(--ink); border-radius: 6px; background: #fff; }
+.search-status { margin: 10px 0 0; font-size: .88rem; color: var(--slate); }
+.search-results { list-style: none; margin: 6px 0 0; padding: 0; }
+.search-results li { margin: 0; border-top: 1px solid var(--rule); }
+.search-results a { display: block; padding: 12px 4px; text-decoration: none; color: var(--ink); }
+.search-results a:hover, .search-results a:focus-visible { background: var(--mist); }
+.search-title { font-weight: 600; color: var(--harbor); margin-right: 8px; }
+.search-kind { font-size: .75rem; color: var(--slate); text-transform: uppercase; letter-spacing: .05em; }
+.search-snip { display: block; font-size: .9rem; color: var(--slate); }
+@media (max-width: 1300px) { .search-toggle span { display: none; } }
+@media (max-width: 1060px) { .search-toggle { margin-left: auto; } .search-toggle ~ .menu, .search-toggle ~ .header-actions + .menu { margin-left: 0; } .search-toggle ~ .header-actions { margin-left: 0; } }
+/* Home page: the menu sits on its own second row, so keep Search on the right beside the phone. */
+@media (min-width: 1061px) { .header-row:has(> .nav) .search-toggle { margin-left: auto; } .header-row:has(> .nav) .search-toggle + .header-actions { margin-left: 0; } }
+@media (max-width: 600px) { .search-toggle { padding: 0 10px; } .header-row:has(.search-toggle) { gap: 10px; } .search-toggle ~ .menu { flex-shrink: 0; } }
+@media (max-width: 420px) { .header-row:has(.search-toggle) .brand { gap: 8px; } .header-row:has(.search-toggle) .brand img { height: 36px; } .header-row:has(.search-toggle) .brand span { font-size: 1rem; } }
+/* Inside pages keep everything on one row, so give it room for Home and Search. */
+@media (min-width: 1061px) {
+  .site-header .header-row:has(> .site-nav) { width: min(100% - 32px, 1360px); gap: 18px; }
+  .header-row > .site-nav { gap: 16px; }
+  .header-row:has(> .site-nav) .brand { flex-shrink: 0; }
+}
+@media (min-width: 1061px) and (max-width: 1379px) { .header-row:has(> .site-nav) .search-toggle span { display: none; } .header-row:has(> .site-nav) .header-phone { display: none; } }
+@media (min-width: 1061px) and (max-width: 1179px) { .header-row:has(> .site-nav) .brand span { display: none; } }
+@media (max-width: 359px) { .header-row:has(.search-toggle) .brand span { display: none; } }
